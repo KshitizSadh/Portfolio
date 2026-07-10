@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kshitiz Sadh — Security Engineer (VAPT / SOC)</title>
+<meta name="description" content="Kshitiz Sadh — final-year CS student working across offensive security (VAPT) and defensive security (SOC). CRTA certified, top 3% TryHackMe.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="wrap">
+        <a href="#home" class="logo">kshitiz<span>@</span>sec</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certs</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#ctf">CTF</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="wrap">
+            <div class="hero-grid">
+                <div>
+                    <p class="eyebrow">Offensive + Defensive Security</p>
+                    <h1>Kshitiz Sadh</h1>
+                    <p class="hero-desc">
+                        Final-year <b>B.Sc (Hons) Computer Science</b> student at Ramanujan College, University of
+                        Delhi. I split my time between <b>penetration testing</b> — finding the way in — and
+                        <b>SOC / blue-team work</b> — watching for it. CRTA-certified, ranked top 3% on TryHackMe.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View projects</a>
+                        <a href="https://github.com/KshitizSadh" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+                    <div class="track-tags">
+                        <span class="tag tag-amber">Red Team / VAPT</span>
+                        <span class="tag tag-teal">Blue Team / SOC</span>
+                        <span class="tag tag-muted">CTF Development</span>
+                    </div>
+
+                    <div class="stat-grid">
+                        <div class="stat-tile">
+                            <div class="stat-num">Top <span data-count="3" data-suffix="%">0%</span></div>
+                            <div class="stat-label">TryHackMe global rank</div>
+                        </div>
+                        <div class="stat-tile">
+                            <div class="stat-num">CRTA</div>
+                            <div class="stat-label">Certified Red Team Analyst</div>
+                        </div>
+                        <div class="stat-tile">
+                            <div class="stat-num"><span data-count="1">0</span> internship</div>
+                            <div class="stat-label">CTF dev @ Razz Security</div>
+                        </div>
+                        <div class="stat-tile">
+                            <div class="stat-num">GenZCTF</div>
+                            <div class="stat-label">Team, boroCTF 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="terminal">
+                    <div class="terminal-bar">
+                        <span class="dot dot-r"></span>
+                        <span class="dot dot-y"></span>
+                        <span class="dot dot-g"></span>
+                        <span class="terminal-title">kshitiz@sec-workstation: ~</span>
+                    </div>
+                    <div class="terminal-body" id="terminal-body"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="wrap">
+            <p class="eyebrow">About</p>
+            <h2>Two tracks, one goal</h2>
+            <p class="section-sub">Understanding how systems break is what makes defending them possible.</p>
+
+            <div class="about-grid">
+                <div class="reveal">
+                    <p>
+                        I'm a final-year <b>B.Sc (Hons) Computer Science</b> student at Ramanujan College,
+                        University of Delhi, building a career at the intersection of offensive and defensive
+                        security. On the offensive side that means structured VAPT work, methodical enumeration,
+                        and clear reporting. On the defensive side it means SOC tooling — alert triage,
+                        detection engineering, and incident response workflows.
+                    </p>
+                    <p>
+                        Recent hands-on work includes a CTF Developer internship at <b>Razz Security IT
+                        Services LLP</b>, home-lab SIEM deployments with <b>Wazuh</b>, SOAR playbooks with
+                        <b>Shuffle</b>, case management in <b>TheHive</b>, and cloud security labs across AWS
+                        IAM, KMS, VPC, CloudTrail, and GuardDuty. I also design cryptography challenges for the
+                        <b>Shadow Network</b> CTF platform and compete with team <b>GenZCTF</b>.
+                    </p>
+                    <p>
+                        Outside security, I explore quantitative finance on the <b>WorldQuant BRAIN</b> platform
+                        and run Pop!_OS dual-booted with Windows as my daily environment.
+                    </p>
+                </div>
+                <div class="reveal">
+                    <div class="focus-card">
+                        <h4><span class="dot-marker" style="background:var(--amber)"></span>Offensive / VAPT</h4>
+                        <p>Web application testing, network penetration testing, vulnerability assessment, and
+                        reporting — applying for VAPT internships across Delhi NCR.</p>
+                    </div>
+                    <div class="focus-card">
+                        <h4><span class="dot-marker" style="background:var(--teal)"></span>Defensive / SOC</h4>
+                        <p>SIEM operations, alert triage, detection engineering, and incident response — targeting
+                        SOC analyst roles alongside my offensive work.</p>
+                    </div>
+                    <div class="focus-card">
+                        <h4><span class="dot-marker" style="background:var(--text-faint)"></span>CTF Development</h4>
+                        <p>Designing cryptography and web-exploitation challenges for the Shadow Network platform;
+                        active competitor on team GenZCTF.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="wrap">
+            <p class="eyebrow">Skills &amp; Tooling</p>
+            <h2>What I work with</h2>
+            <p class="section-sub">Organized by where each tool actually earns its keep.</p>
+
+            <div class="skills-grid">
+                <div class="skill-panel reveal">
+                    <div class="skill-panel-head">
+                        <h3>Offensive / VAPT</h3>
+                        <span class="tag tag-amber">Red team</span>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><img src="icons/burpsuite.png" alt="">Burp Suite</div>
+                        <div class="tool-item"><img src="icons/metasploit.png" alt="">Metasploit</div>
+                        <div class="tool-item"><img src="icons/nmap.png" alt="">Nmap</div>
+                        <div class="tool-item"><img src="icons/Openvas.png" alt="">OpenVAS</div>
+                        <div class="tool-item"><img src="icons/hashcat.png" alt="">Hashcat</div>
+                        <div class="tool-item"><img src="icons/john.png" alt="">John the Ripper</div>
+                    </div>
+                </div>
+
+                <div class="skill-panel reveal">
+                    <div class="skill-panel-head">
+                        <h3>Defensive / SOC</h3>
+                        <span class="tag tag-teal">Blue team</span>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><img src="icons/wireshark.png" alt="">Wireshark</div>
+                        <div class="tool-item"><img src="icons/ftk.png" alt="">FTK Imager</div>
+                        <div class="tool-item">🛡️ Wazuh SIEM</div>
+                        <div class="tool-item">🔀 Shuffle SOAR</div>
+                        <div class="tool-item">🐝 TheHive</div>
+                        <div class="tool-item">🗺️ MITRE ATT&amp;CK</div>
+                    </div>
+                </div>
+
+                <div class="skill-panel reveal">
+                    <div class="skill-panel-head">
+                        <h3>Cloud &amp; Dev</h3>
+                        <span class="tag tag-muted">Foundation</span>
+                    </div>
+                    <div class="tool-list">
+                        <div class="tool-item"><img src="icons/git.png" alt="">Git</div>
+                        <div class="tool-item">☁️ AWS IAM · KMS · VPC</div>
+                        <div class="tool-item">📡 CloudTrail · GuardDuty</div>
+                        <div class="tool-item">🐧 Linux (Pop!_OS)</div>
+                        <div class="tool-item">🐍 Python</div>
+                        <div class="tool-item">📊 WorldQuant BRAIN</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+        <div class="wrap">
+            <p class="eyebrow">Certifications</p>
+            <h2>Credentials</h2>
+            <p class="section-sub">Sequenced deliberately for both depth and Indian-market ATS discoverability.</p>
+
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <span class="cert-status" style="color:var(--teal);background:var(--teal-dim)">ACTIVE</span>
+                    <h3>CRTA</h3>
+                    <p class="cert-issuer">Certified Red Team Analyst</p>
+                    <p class="cert-id">Credential ID: 69761670fbb79ac758559c7b</p>
+                </div>
+                <div class="cert-card reveal">
+                    <span class="cert-status" style="color:var(--amber);background:var(--amber-dim)">IN PROGRESS</span>
+                    <h3>Security+ SY0-701</h3>
+                    <p class="cert-issuer">CompTIA</p>
+                    <p class="cert-id">First in the certification sequence — core theory + HR/ATS credential.</p>
+                </div>
+                <div class="cert-card reveal">
+                    <span class="cert-status" style="color:var(--amber);background:var(--amber-dim)">IN PROGRESS</span>
+                    <h3>eJPT</h3>
+                    <p class="cert-issuer">INE Security</p>
+                    <p class="cert-id">Practical VAPT credential, next in sequence after Security+.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE / EDUCATION -->
+    <section id="experience">
+        <div class="wrap">
+            <p class="eyebrow">Experience &amp; Education</p>
+            <h2>Timeline</h2>
+            <p class="section-sub">&nbsp;</p>
+
+            <div class="timeline">
+                <div class="tl-item reveal">
+                    <div class="tl-date">FEB 2026 — JUN 2026</div>
+                    <h4>CTF Developer Intern</h4>
+                    <div class="tl-org">Razz Security IT Services LLP</div>
+                    <p class="tl-desc">Designed and built CTF challenges, including web exploitation and hosted
+                    infrastructure for challenge.razzify.in.</p>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-date">2026</div>
+                    <h4>Co-Anchor, ICET-AICS 2026</h4>
+                    <div class="tl-org">Ramanujan College — AI/CS Conference</div>
+                    <p class="tl-desc">Co-anchored conference tracks at the college's AI/CS conference.</p>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-date">2023 — 2027</div>
+                    <h4>B.Sc (Hons) Computer Science</h4>
+                    <div class="tl-org">Ramanujan College, University of Delhi</div>
+                    <p class="tl-desc">Final-year student; coursework spans Operating Systems, Networks, DBMS,
+                    and Data Structures alongside independent security projects.</p>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-date">2023</div>
+                    <h4>Senior Secondary (CBSE)</h4>
+                    <div class="tl-org">R.S.B.V, Gandhi Nagar, East Delhi</div>
+                    <p class="tl-desc"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="wrap">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work</h2>
+            <p class="section-sub">Logged like findings in a report — what it is, what it touches, where to look closer.</p>
+
+            <div class="project-grid">
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-01</span>
+                        <span class="impact-badge" style="color:var(--teal);background:var(--teal-dim)">SOC / AI</span>
+                    </div>
+                    <h3>AI Security Alert Triage Assistant</h3>
+                    <p class="finding-desc">Automates first-pass SOC alert triage by pairing Wazuh detections with
+                    locally-run LLMs (Llama 3.1 / DeepSeek-R1 via Ollama) to summarize, classify, and prioritize
+                    incoming alerts.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-teal">Wazuh</span>
+                        <span class="tag tag-muted">Ollama</span>
+                        <span class="tag tag-muted">Llama 3.1</span>
+                    </div>
+                    <a href="#" class="finding-link pending">Repo link coming soon</a>
+                </div>
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-02</span>
+                        <span class="impact-badge" style="color:var(--amber);background:var(--amber-dim)">AppSec / AI</span>
+                    </div>
+                    <h3>Vulnsplain</h3>
+                    <p class="finding-desc">A Python static-analysis (SAST) tool that scans source code for
+                    vulnerabilities, then uses an LLM to explain each finding in plain language and suggest fixes.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-amber">Python</span>
+                        <span class="tag tag-muted">SAST</span>
+                        <span class="tag tag-muted">LLM triage</span>
+                    </div>
+                    <a href="#" class="finding-link pending">Repo link coming soon</a>
+                </div>
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-03</span>
+                        <span class="impact-badge" style="color:var(--teal);background:var(--teal-dim)">Blue Team</span>
+                    </div>
+                    <h3>Wazuh SIEM Home Lab</h3>
+                    <p class="finding-desc">A full home-lab SIEM deployment with a custom File Integrity Monitoring
+                    rule (Rule 550) that detects real-time tampering with the hosts file.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-teal">Wazuh</span>
+                        <span class="tag tag-muted">FIM</span>
+                        <span class="tag tag-muted">Detection eng.</span>
+                    </div>
+                    <a href="#" class="finding-link pending">Repo link coming soon</a>
+                </div>
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-04</span>
+                        <span class="impact-badge" style="color:var(--teal);background:var(--teal-dim)">Cloud Security</span>
+                    </div>
+                    <h3>AWS Cloud Security Labs</h3>
+                    <p class="finding-desc">Hands-on labs covering IAM policy hardening, KMS key management, VPC
+                    network segmentation, CloudTrail auditing, and GuardDuty threat detection.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-teal">AWS</span>
+                        <span class="tag tag-muted">IAM</span>
+                        <span class="tag tag-muted">GuardDuty</span>
+                    </div>
+                    <a href="#" class="finding-link pending">Repo link coming soon</a>
+                </div>
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-05</span>
+                        <span class="impact-badge" style="color:var(--amber);background:var(--amber-dim)">ML / Network</span>
+                    </div>
+                    <h3>Botnet Detection System</h3>
+                    <p class="finding-desc">A Python + ML classifier that preprocesses network traffic and
+                    distinguishes normal traffic from botnet activity, with model evaluation included.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-amber">Python</span>
+                        <span class="tag tag-muted">scikit-learn</span>
+                        <span class="tag tag-muted">Network security</span>
+                    </div>
+                    <a href="https://github.com/KshitizSadh/Botnet-detection-system" target="_blank" rel="noopener" class="finding-link">
+                        View on GitHub
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                    </a>
+                </div>
+
+                <div class="finding-card reveal">
+                    <div class="finding-head">
+                        <span class="finding-id">PROJ-06</span>
+                        <span class="impact-badge" style="color:var(--amber);background:var(--amber-dim)">CTF Dev</span>
+                    </div>
+                    <h3>Shadow Network — CTF Platform</h3>
+                    <p class="finding-desc">Cryptography challenge track for the Shadow Network CTF platform,
+                    including a compression side-channel, Bleichenbacher RSA, timestamp-seeded RSA, and
+                    AES-CTR nonce-reuse challenges.</p>
+                    <div class="finding-tags">
+                        <span class="tag tag-amber">Crypto</span>
+                        <span class="tag tag-muted">CTF design</span>
+                        <span class="tag tag-muted">RSA / AES</span>
+                    </div>
+                    <a href="#" class="finding-link pending">Repo link coming soon</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTF / ACHIEVEMENTS -->
+    <section id="ctf">
+        <div class="wrap">
+            <p class="eyebrow">CTF &amp; Community</p>
+            <h2>Competing and building</h2>
+            <p class="section-sub">&nbsp;</p>
+
+            <div class="ctf-grid">
+                <div class="ctf-card reveal">
+                    <h3>boroCTF 2026</h3>
+                    <p>Competed with team <b>GenZCTF</b> across web exploitation (SSTI, JWT bypass), binary
+                    exploitation, steganography, OSINT, network forensics, and Windows kernel driver
+                    reverse engineering.</p>
+                </div>
+                <div class="ctf-card reveal">
+                    <h3>TryHackMe — Top 3%</h3>
+                    <p>Ranked in the top 3% globally, with continued room-solving across offensive and
+                    defensive learning paths.</p>
+                </div>
+                <div class="ctf-card reveal">
+                    <h3>Shadow Network</h3>
+                    <p>Ongoing challenge development for the Shadow Network CTF platform, focused on the
+                    cryptography track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="wrap">
+            <p class="eyebrow">Contact</p>
+            <h2>Let's talk</h2>
+            <p class="section-sub">Open to VAPT and SOC analyst internships across Delhi NCR.</p>
+
+            <div class="contact-grid">
+                <div class="reveal">
+                    <div class="social-grid">
+                        <a href="https://github.com/KshitizSadh" target="_blank" rel="noopener" class="social-row">
+                            <span>GitHub</span><span>↗</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/kshitiz-dev-sadh-1252831bb/" target="_blank" rel="noopener" class="social-row">
+                            <span>LinkedIn</span><span>↗</span>
+                        </a>
+                        <a href="https://tryhackme.com/p/TheIrregular" target="_blank" rel="noopener" class="social-row">
+                            <span>TryHackMe</span><span>↗</span>
+                        </a>
+                        <a href="https://app.hackthebox.com/" target="_blank" rel="noopener" class="social-row">
+                            <span>HackTheBox</span><span>↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send message</button>
+                    <p class="form-note" id="formNote"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Kshitiz Sadh — Security Engineer, VAPT &amp; SOC</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
