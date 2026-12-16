@@ -1,0 +1,7 @@
+[
+  {
+    "check": "section-gaps",
+    "target": "section#process",
+    "reason": "Held pinned-chapters section is two screens by the dealt moment design; at 1024px the seam measure counts the sticky viewport content against the full held box height, so the gap reads structural, not slack."
+  }
+]
